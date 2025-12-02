@@ -1,0 +1,26 @@
+{
+  "Command": "HT",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/ht.html",
+  "Description": "Horizontal tab",
+  "Category": "Print Position",
+  "Details": [
+    { "title": "Name", "content": "Horizontal tab" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>HT</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>09</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>9</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["HT"] },
+        { "type": "Hex", "format": ["0x09"] },
+        { "type": "Decimal", "format": [9] }
+      ]
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Moves the print position to the next horizontal tab position.</div>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>This command is ignored unless the next horizontal tab position has been set.</div>\n</li>\n<li>\n<div>If the next horizontal tab position exceeds the print area, the printer sets the print\nposition to [Print area width + 1].\n</div>\n</li>\n<li>\n<div>If this command is processed when the print position is at [Print area width + 1],\nthe printer executes <a href=\"glossary.html\">Print buffer-full printing</a> of the current line and horizontal tab processing from the beginning of the next\nline. In this case, in Page mode, the printer does not execute printing, but the print\nposition is moved.\n</div>\n</li>\n<li>\n<div>Horizontal tab positions are set by <a href=\"esc_cd.html\">ESC D</a>.\n</div>\n</li>\n<li>\n<div>The printer will not be in the beginning of the line by executing this command.</div>\n</li>\n<li>\n<div>When underline mode is turned on, the underline will not be printed under the tab\nspace skipped by this command.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

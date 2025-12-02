@@ -1,0 +1,58 @@
+{
+  "Command": "DLE DC4 (fn=8)",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/dle_dc4_fn8.html",
+  "Description": "Clear buffer(s)",
+  "Category": "Miscellaneous",
+  "Details": [
+    { "title": "Name", "content": "Clear buffer(s)" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>DLE</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>DC4</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">fn</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d1</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d2</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d3</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d4</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d5</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d6</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">d7</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>10</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>14</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">08</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">01</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">03</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">14</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">01</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">06</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">02</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">08</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>16</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>20</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">8</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">1</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">3</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">20</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">1</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">6</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">2</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">8</font></div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        {
+          "type": "ASCII",
+          "format": [
+            "DLE",
+            "DC4",
+            { "parameter": "fn" },
+            { "parameter": "d1" },
+            { "parameter": "d2" },
+            { "parameter": "d3" },
+            { "parameter": "d4" },
+            { "parameter": "d5" },
+            { "parameter": "d6" },
+            { "parameter": "d7" }
+          ]
+        },
+        {
+          "type": "Hex",
+          "format": [
+            "0x10",
+            "0x14",
+            "0x08",
+            "0x01",
+            "0x03",
+            "0x14",
+            "0x01",
+            "0x06",
+            "0x02",
+            "0x08"
+          ]
+        },
+        { "type": "Decimal", "format": [16, 20, 8, 1, 3, 20, 1, 6, 2, 8] }
+      ]
+    },
+    {
+      "title": "Range",
+      "content": "\n<div>\n<div><font class=\"parameter\">fn</font> = 8\n</div>\n</div>\n<div>\n<div><font class=\"parameter\">d1</font> = 1, <font class=\"parameter\">d2</font> = 3, <font class=\"parameter\">d3</font> = 20, <font class=\"parameter\">d4</font> = 1, <font class=\"parameter\">d5</font> = 6, <font class=\"parameter\">d6</font> = 2, <font class=\"parameter\">d7</font> = 8\n</div>\n</div>\n"
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Clears all data stored in the receive buffer and the print buffer and transmits Clear\nresponse.\n</div>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>Do not use this command in a system in which the printer is used with the OPOS driver\nand Java POS driver that are provided by Seiko Epson Corporation.\n</div>\n</li>\n<li>\n<div>This is a Real-time command. Refer to <a href=\"realtime_commands.html\">Notes of Real-time Commands</a> for usage note.\n</div>\n</li>\n<li>\n<div>When this command is transmitted, do not transmit data that follows until the Clear\nresponseis received.\n</div>\n</li>\n<li>\n<div>If this command is sent while another command is processing, processing of the other\ncommand is canceled.\n</div>\n</li>\n<li style=\"list-style:none\">\n<div>\n<div>Exmaple: If this command is sent while NV graphics is defined, the definition will\nbe canceled.\n</div>\n</div>\n</li>\n<li>\n<div>If this command is processed in Page mode, the printer returns to Standard mode. The\nsetting of <a href=\"esc_cw.html\">ESC W</a> is changed to the default.\n</div>\n</li>\n<li>\n<div>This command does not change or initialize settings of other commands (except for\n<a href=\"esc_cw.html\">ESC W</a> with Page modeselected).\n</div>\n</li>\n<li>\n<div>The command execution moves the print position to left side of the printable area.</div>\n</li>\n<li>\n<div>If this command is executed when a recoverable error has occurred, the printer recovers\nfrom the error. This is the same function as <a href=\"dle_enq.html\">DLE ENQ</a>.\n</div>\n</li>\n<li>\n<div>When buffer clear processing is finished, the printer transmits the Clear response\nas shown below.\n</div>\n</li>\n<li style=\"list-style:none\">\n<div>\n<div class=\"indent\">\n<div>\n<table class=\"grid\">\n<colgroup width=\"32%\"></colgroup>\n<colgroup width=\"12%\"></colgroup>\n<colgroup width=\"20%\"></colgroup>\n<colgroup width=\"35%\"></colgroup>\n<thead>\n<tr id=\"3r_ePOS_Header03_Header112_Header25_TextLv21_TextLv32_TextLv41_BoxSpace1_Table1_TableHead1_TableRow1\">\n<th>\n<div>\n<div>Clear response</div>\n</div>\n</th>\n<th>\n<div>\n<div>Hex</div>\n</div>\n</th>\n<th>\n<div>\n<div>Decimal</div>\n</div>\n</th>\n<th>\n<div>\n<div>Number of bytes</div>\n</div>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr id=\"3r_ePOS_Header03_Header112_Header25_TextLv21_TextLv32_TextLv41_BoxSpace1_Table1_TableBody1_TableRow1\">\n<td>\n<div>\n<div>Header</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>37h</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>55</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>1 byte</div>\n</div>\n</td>\n</tr>\n<tr id=\"3r_ePOS_Header03_Header112_Header25_TextLv21_TextLv32_TextLv41_BoxSpace1_Table1_TableBody1_TableRow2\">\n<td>\n<div>\n<div>Identifier</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>25h</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>37</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>1 byte</div>\n</div>\n</td>\n</tr>\n<tr id=\"3r_ePOS_Header03_Header112_Header25_TextLv21_TextLv32_TextLv41_BoxSpace1_Table1_TableBody1_TableRow3\">\n<td>\n<div>\n<div>NUL</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>00h</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>0</div>\n</div>\n</td>\n<td style=\"text-align:center;\">\n<div>\n<div>1 byte</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "Command": "CR",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/cr.html",
+  "Description": "Print and carriage return",
+  "Category": "Print",
+  "Details": [
+    { "title": "Name", "content": "Print and carriage return" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>CR</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>0D</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>13</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["CR"] },
+        { "type": "Hex", "format": ["0x0D"] },
+        { "type": "Decimal", "format": [13] }
+      ]
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Executes one of the following operations.</div>\n</div>\n<div>\n<table class=\"grid\">\n<colgroup width=\"17%\"></colgroup>\n<colgroup width=\"26%\"></colgroup>\n<colgroup width=\"57%\"></colgroup>\n<thead>\n<tr id=\"3r_ePOS_Header03_Header15_Header23_TextLv22_BoxSpace1_Table1_TableHead1_TableRow1\">\n<th>\n<div>\n<div>Print head alignment</div>\n</div>\n</th>\n<th>\n<div>\n<div>When auto line feed is enabled</div>\n</div>\n</th>\n<th>\n<div>\n<div>When auto line feed is disabled</div>\n</div>\n</th>\n</tr>\n</thead>\n<tbody>\n<tr id=\"3r_ePOS_Header03_Header15_Header23_TextLv22_BoxSpace1_Table1_TableBody1_TableRow1\">\n<td>\n<div>\n<div>Horizontal alignment</div>\n</div>\n</td>\n<td>\n<div>\n<div>Executes printing and one line feed as <a href=\"lf.html\">LF</a></div>\n</div>\n</td>\n<td>\n<div>\n<div>This command is ignored.</div>\n</div>\n</td>\n</tr>\n<tr id=\"3r_ePOS_Header03_Header15_Header23_TextLv22_BoxSpace1_Table1_TableBody1_TableRow2\">\n<td>\n<div>\n<div>Vertical alignment</div>\n</div>\n</td>\n<td>\n<div>\n<div>Executes printing and one line feed as <a href=\"lf.html\">LF</a></div>\n</div>\n</td>\n<td>\n<div>\n<div>In Standard mode, prints the data in the print buffer and moves the print position\nto the beginning of the print line.\n</div>\n</div>\n<div>\n<div>in Page mode, moves the print position to the beginning of the print line.</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div>\n<ul class=\"disco\">\n<li>\n<div>[Horizontal alignment] is applied to Line thermal head or Shuttle head.</div>\n</li>\n<li>\n<div>[Vertical alignment] is applied to Serial dot head.</div>\n</li>\n</ul>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>With a serial interface, the command performs as if auto line feed is disabled.</div>\n</li>\n<li>\n<div>Enabling or disabling the auto line feed can be selected by the DIP switch or the\nmemory switch. Memory switch can be changed with <a href=\"gs_lparen_ce_fn03.html\">GS ( E <font class=\"affix\">&nbsp;&nbsp;&lt;Function 3&gt;</font>\n</a>;.\n</div>\n</li>\n<li>\n<div>After printing, the print position is moved to left side of the printable area. Also,\nthe printer is in the status \"<a href=\"glossary.html\">Beginning of the line</a>\".\n</div>\n</li>\n<li>\n<div>When this command is processed in Page mode, only the print position moves, and the\nprinter does not perform actual printing.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

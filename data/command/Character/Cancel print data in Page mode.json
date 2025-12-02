@@ -1,0 +1,26 @@
+{
+  "Command": "CAN",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/can.html",
+  "Description": "Cancel print data in Page mode",
+  "Category": "Character",
+  "Details": [
+    { "title": "Name", "content": "Cancel print data in Page mode" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>CAN</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>18</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>24</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["CAN"] },
+        { "type": "Hex", "format": ["0x18"] },
+        { "type": "Decimal", "format": [24] }
+      ]
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>in Page mode, deletes all the print data in the current print area.</div>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>This command is enabled only in Page mode. Page mode is selected by <a href=\"esc_cl.html\">ESC L</a>.\n</div>\n</li>\n<li>\n<div>If data set in the previously specified print area is set in the currently specified\nprint area, it is deleted.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

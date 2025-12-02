@@ -1,0 +1,34 @@
+{
+  "Command": "ESC SP",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/esc_space.html",
+  "Description": "Set right-side character spacing",
+  "Category": "Character",
+  "Details": [
+    { "title": "Name", "content": "Set right-side character spacing" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>ESC</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>SP</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>1B</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>20</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>27</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>32</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["ESC", "SP", { "parameter": "n" }] },
+        { "type": "Hex", "format": ["0x1B", "0x20", { "parameter": "n" }] },
+        { "type": "Decimal", "format": [27, 32, { "parameter": "n" }] }
+      ]
+    },
+    {
+      "title": "Range",
+      "content": "\n<div>\n<div><font class=\"parameter\">n</font> = 0 – 255\n</div>\n</div>\n"
+    },
+    {
+      "title": "Default",
+      "content": "\n<div>\n<div><font class=\"parameter\">n</font> = 0\n</div>\n</div>\n"
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Sets the right-side character spacing to <font class=\"parameter\">n</font> × (horizontal or vertical motion unit).\n</div>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>The character spacing set by this command is effective for alphanumeric, Kana, and\nuser-defined characters.\n</div>\n</li>\n<li>\n<div>When characters are enlarged, the character spacing is <font class=\"parameter\">n</font> times normal value.\n</div>\n</li>\n<li>\n<div>When Standard mode is selected, the horizontal motion unit is used.</div>\n</li>\n<li>\n<div>when Page mode is selected, the vertical or horizontal motion unit is used for the\nprint direction set by <a href=\"esc_ct.html\">ESC T</a>.\n</div>\n</li>\n<li style=\"list-style:none\">\n<div>\n<ul class=\"piazza\">\n<li>\n<div>When the starting position is set to the upper left or lower right of the print area\nusing <a href=\"esc_ct.html\">ESC T</a>, the horizontal motion unit is used.\n</div>\n</li>\n<li>\n<div>When the starting position is set to the upper right or lower left of the print area\nusing <a href=\"esc_ct.html\">ESC T</a>, the vertical motion unit is used.\n</div>\n</li>\n</ul>\n</div>\n</li>\n<li>\n<div>The character spacing can be set independently in Standard mode and in Page mode.</div>\n</li>\n<li style=\"list-style:none\">\n<div>\n<ul class=\"piazza\">\n<li>\n<div>In Standard mode this command sets the character spacing of Standard mode.</div>\n</li>\n<li>\n<div>in Page mode this command sets the character spacing of page mode.</div>\n</li>\n</ul>\n</div>\n</li>\n<li>\n<div>If the horizontal or vertical motion unit is changed after this command is executed,\nthe character spacing is not changed.\n</div>\n</li>\n<li>\n<div>Settings of this command are effective until <a href=\"esc_atsign.html\">ESC @</a> is executed, the printer is reset, or the power is turned off.\n</div>\n</li>\n<li>\n<div>It is used to change the spacing between characters.</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

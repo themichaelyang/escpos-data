@@ -2,10 +2,13 @@
   "name": "escpos-html",
   "module": "index.ts",
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "prettier": "^3.7.3"
   },
   "scripts": {
-    "generate-overview": "bun src/overview.ts"
+    "generate-command-list": "bun src/commands.ts",
+    "generate-command-details": "bun src/details.ts",
+    "format-data": "bunx prettier --write 'data/**/*.json'"
   },
   "peerDependencies": {
     "typescript": "^5"

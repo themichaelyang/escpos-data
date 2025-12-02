@@ -1,0 +1,34 @@
+{
+  "Command": "ESC %",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/esc_percent.html",
+  "Description": "Select/cancel user-defined character set",
+  "Category": "Character",
+  "Details": [
+    { "title": "Name", "content": "Select/cancel user-defined character set" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>ESC</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>%</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>1B</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>25</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>27</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>37</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["ESC", "%", { "parameter": "n" }] },
+        { "type": "Hex", "format": ["0x1B", "0x25", { "parameter": "n" }] },
+        { "type": "Decimal", "format": [27, 37, { "parameter": "n" }] }
+      ]
+    },
+    {
+      "title": "Range",
+      "content": "\n<div>\n<div><font class=\"parameter\">n</font> = 0 – 255\n</div>\n</div>\n"
+    },
+    {
+      "title": "Default",
+      "content": "\n<div>\n<div><font class=\"parameter\">n</font> = 0\n</div>\n</div>\n"
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Selects or cancels the user-defined character set.</div>\n</div>\n<div>\n<ul class=\"disco\">\n<li>\n<div>When the <abbr title=\"Least Significant Bit\">LSB</abbr> of <font class=\"parameter\">n</font> is 0, the user-defined character set is canceled.\n</div>\n</li>\n<li>\n<div>When the <abbr title=\"Least Significant Bit\">LSB</abbr> of <font class=\"parameter\">n</font> is 1, the user-defined character set is selected.\n</div>\n</li>\n</ul>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>When the user-defined character set is canceled, the resident character set is automatically\nselected.\n</div>\n</li>\n<li>\n<div>Settings of this command are effective until <a href=\"esc_atsign.html\">ESC @</a> is executed, the printer is reset, or the power is turned off.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

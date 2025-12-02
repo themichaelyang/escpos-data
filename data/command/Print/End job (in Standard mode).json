@@ -1,0 +1,26 @@
+{
+  "Command": "FF (in Standard mode)",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/ff_in_standard.html",
+  "Description": "End job (in Standard mode)",
+  "Category": "Print",
+  "Details": [
+    { "title": "Name", "content": "End job (in Standard mode)" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>FF</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>0C</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>12</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["FF"] },
+        { "type": "Hex", "format": ["0x0C"] },
+        { "type": "Decimal", "format": [12] }
+      ]
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>\"Printing is completed\" in Standard mode.</div>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>This command is enabled only in Standard mode. See FF (in Page mode) to use the command\nin Page mode. Standard mode can be selected by <a href=\"esc_cs.html\">ESC S</a>.\n</div>\n</li>\n<li>\n<div>\"Printing is completed\". \"Printing is completed\" indicates that a series of printing\nactions has been completed and subsequent data will be printed separately.\n</div>\n</li>\n<li>\n<div>When the cutting position is reserved by <a href=\"gs_cv.html\">GS V</a> &lt;Function C&gt; or <a href=\"gs_lparen_cv_fn51.html\">GS ( V <font class=\"affix\">&nbsp;&nbsp;&lt;Function 51&gt;</font>\n</a>, the paper is fed to the cutting position and is cut.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

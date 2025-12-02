@@ -2,12 +2,12 @@ import puppeteer from "puppeteer-core"
 
 export async function openPage(url: string) {
   const browser = await puppeteer.launch({
-    executablePath:
-      "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    executablePath: process.env.CHROME_PATH,
     headless: false,
   })
 
   const page = await browser.newPage()
+  console.log(`Visiting ${url}`)
   await page.goto(url)
 
   try {
@@ -18,5 +18,5 @@ export async function openPage(url: string) {
     console.error("Button not found")
   }
 
-  return page
+  return { browser, page }
 }

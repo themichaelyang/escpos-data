@@ -1,0 +1,66 @@
+{
+  "Command": "DLE DC4 (fn=3)",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/dle_dc4_fn3.html",
+  "Description": "Sound buzzer in real-time",
+  "Category": "Miscellaneous",
+  "Details": [
+    { "title": "Name", "content": "Sound buzzer in real-time" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>DLE</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>DC4</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">fn</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">a</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">r</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">t1</font></div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">t2</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>10</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>14</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">03</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">a</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">r</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">t1</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">t2</font></div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>16</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>20</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"fix_param\">3</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">a</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">n</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">r</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">t1</font></div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div><font class=\"parameter\">t2</font></div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        {
+          "type": "ASCII",
+          "format": [
+            "DLE",
+            "DC4",
+            { "parameter": "fn" },
+            { "parameter": "a" },
+            { "parameter": "n" },
+            { "parameter": "r" },
+            { "parameter": "t1" },
+            { "parameter": "t2" }
+          ]
+        },
+        {
+          "type": "Hex",
+          "format": [
+            "0x10",
+            "0x14",
+            "0x03",
+            { "parameter": "a" },
+            { "parameter": "n" },
+            { "parameter": "r" },
+            { "parameter": "t1" },
+            { "parameter": "t2" }
+          ]
+        },
+        {
+          "type": "Decimal",
+          "format": [
+            16,
+            20,
+            3,
+            { "parameter": "a" },
+            { "parameter": "n" },
+            { "parameter": "r" },
+            { "parameter": "t1" },
+            { "parameter": "t2" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Range",
+      "content": "\n<div>\n<div><font class=\"parameter\">fn</font> = 3\n</div>\n</div>\n<div>\n<div><font class=\"parameter\">a</font>, <font class=\"parameter\">n</font>, <font class=\"parameter\">r</font>, <font class=\"parameter\">t1</font>, <font class=\"parameter\">t2</font>: different depending on the printers.\n</div>\n</div>\n<div class=\"EU-m30 TM-L100 TM-m10 TM-m30 TM-m30II TM-m30II-H TM-m30III TM-m30III-H TM-m30II-NT TM-m30II-S TM-m30II-SL TM-m50 TM-m50II TM-m50II-H TM-T20 TM-T20II TM-T20III TM-T20IIIL TM-T20IV TM-T20IV-L TM-T20IV-SP TM-T20X TM-T20X-II TM-T70II TM-T81III TM-T82II TM-T82III TM-T82IIIL TM-T82IV TM-T82IV-L TM-T82X TM-T82X-II TM-T83III TM-T83IV TM-T88V TM-T88VI TM-T88VII TM-T100 TM-U220II hide\" style=\"display: none;\">\n<div class=\"Header3\">\n<h4 class=\"Head-D model\"><span class=\"EU-m30 hide\"><span class=\"model-separator\">, </span>EU-m30</span><span class=\"TM-L100 hide\"><span class=\"model-separator\">, </span>TM-L100</span><span class=\"TM-m10 hide\"><span class=\"model-separator\">, </span>TM-m10</span><span class=\"TM-m30 hide\"><span class=\"model-separator\">, </span>TM-m30</span><span class=\"TM-m30II hide\"><span class=\"model-separator\">, </span>TM-m30II</span><span class=\"TM-m30II-H hide\"><span class=\"model-separator\">, </span>TM-m30II-H</span><span class=\"TM-m30III hide\"><span class=\"model-separator\">, </span>TM-m30III</span><span class=\"TM-m30III-H hide\"><span class=\"model-separator\">, </span>TM-m30III-H</span><span class=\"TM-m30II-NT hide\"><span class=\"model-separator\">, </span>TM-m30II-NT</span><span class=\"TM-m30II-S hide\"><span class=\"model-separator\">, </span>TM-m30II-S</span><span class=\"TM-m30II-SL hide\"><span class=\"model-separator\">, </span>TM-m30II-SL</span><span class=\"TM-m50 hide\"><span class=\"model-separator\">, </span>TM-m50</span><span class=\"TM-m50II hide\"><span class=\"model-separator\">, </span>TM-m50II</span><span class=\"TM-m50II-H hide\"><span class=\"model-separator\">, </span>TM-m50II-H</span><span class=\"TM-T20 hide\"><span class=\"model-separator\">, </span>TM-T20</span><span class=\"TM-T20II hide\"><span class=\"model-separator\">, </span>TM-T20II</span><span class=\"TM-T20III hide\"><span class=\"model-separator\">, </span>TM-T20III</span><span class=\"TM-T20IIIL hide\"><span class=\"model-separator\">, </span>TM-T20IIIL</span><span class=\"TM-T20IV hide\"><span class=\"model-separator\">, </span>TM-T20IV</span><span class=\"TM-T20IV-L hide\"><span class=\"model-separator\">, </span>TM-T20IV-L</span><span class=\"TM-T20IV-SP hide\"><span class=\"model-separator\">, </span>TM-T20IV-SP</span><span class=\"TM-T20X hide\"><span class=\"model-separator\">, </span>TM-T20X</span><span class=\"TM-T20X-II hide\"><span class=\"model-separator\">, </span>TM-T20X-II</span><span class=\"TM-T70II hide\"><span class=\"model-separator\">, </span>TM-T70II</span><span class=\"TM-T81III hide\"><span class=\"model-separator\">, </span>TM-T81III</span><span class=\"TM-T82II hide\"><span class=\"model-separator\">, </span>TM-T82II</span><span class=\"TM-T82III hide\"><span class=\"model-separator\">, </span>TM-T82III</span><span class=\"TM-T82IIIL hide\"><span class=\"model-separator\">, </span>TM-T82IIIL</span><span class=\"TM-T82IV hide\"><span class=\"model-separator\">, </span>TM-T82IV</span><span class=\"TM-T82IV-L hide\"><span class=\"model-separator\">, </span>TM-T82IV-L</span><span class=\"TM-T82X hide\"><span class=\"model-separator\">, </span>TM-T82X</span><span class=\"TM-T82X-II hide\"><span class=\"model-separator\">, </span>TM-T82X-II</span><span class=\"TM-T83III hide\"><span class=\"model-separator\">, </span>TM-T83III</span><span class=\"TM-T83IV hide\"><span class=\"model-separator\">, </span>TM-T83IV</span><span class=\"TM-T88V hide\"><span class=\"model-separator\">, </span>TM-T88V</span><span class=\"TM-T88VI hide\"><span class=\"model-separator\">, </span>TM-T88VI</span><span class=\"TM-T88VII hide\"><span class=\"model-separator\">, </span>TM-T88VII</span><span class=\"TM-T100 hide\"><span class=\"model-separator\">, </span>TM-T100</span><span class=\"TM-U220II hide\"><span class=\"model-separator\">, </span>TM-U220II</span>:\n</h4>\n<div class=\"indent\">\n<div>\n<div><font class=\"parameter\">a</font> = 0, <font class=\"parameter\">n</font> = 0, <font class=\"parameter\">r</font> = 0, <font class=\"parameter\">t1</font> = 1, <font class=\"parameter\">t2</font> = 0\n</div>\n</div>\n</div>\n</div>\n</div>\n"
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Sounds the buzzer with a sound pattern specified by <font class=\"parameter\">a</font> the number of times specified by <font class=\"parameter\">r</font>.\n</div>\n</div>\n<div>\n<ul class=\"disco\">\n<li>\n<div>When <font class=\"parameter\">a</font> = 0, stops sounding the buzzer.\n</div>\n</li>\n<li>\n<div>When <font class=\"parameter\">r</font> = 0, repeats a sound pattern specified by <font class=\"parameter\">a</font> infinitely.\n</div>\n</li>\n</ul>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>This is a Real-time command. Refer to <a href=\"realtime_commands.html\">Notes of Real-time Commands</a> for usage note.\n</div>\n</li>\n<li>\n<div>This command can be used after enabling real time command processing with <a href=\"gs_lparen_cd.html\">GS ( D</a>.\n</div>\n</li>\n<li>\n<div>The function of not sounding the buzzer affects autonomous buzzer sound (errors, paper-end)\nand buzzer sound with <a href=\"esc_lparen_ca_fn97.html\">ESC ( A <font class=\"affix\">&nbsp;&nbsp;&lt;Function 97&gt;</font>\n</a>, buzzer sound during cutting, buzzer sound by generating the specified pulse.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}

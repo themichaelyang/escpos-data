@@ -1,0 +1,26 @@
+{
+  "Command": "LF",
+  "Link": "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/lf.html",
+  "Description": "Print and line feed",
+  "Category": "Print",
+  "Details": [
+    { "title": "Name", "content": "Print and line feed" },
+    {
+      "title": "Format",
+      "content": "\n<div>\n<table class=\"parameter\">\n<tbody>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>ASCII</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>&nbsp;&nbsp;&nbsp;</div>\n</div>\n</td>\n<td style=\"\">\n<div>\n<div>LF</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Hex</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>0A</div>\n</div>\n</td>\n</tr>\n<tr>\n<td style=\"text-align:left;\">\n<div>\n<div>Decimal</div>\n</div>\n</td>\n<td style=\"\"></td>\n<td style=\"\">\n<div>\n<div>10</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+      "formats": [
+        { "type": "ASCII", "format": ["LF"] },
+        { "type": "Hex", "format": ["0x0A"] },
+        { "type": "Decimal", "format": [10] }
+      ]
+    },
+    {
+      "title": "Description",
+      "content": "\n<div>\n<div>Prints the data in the print buffer and feeds one line, based on the current line\nspacing.\n</div>\n</div>\n"
+    },
+    {
+      "title": "Notes",
+      "content": "\n<div>\n<ul class=\"disco\">\n<li>\n<div>The amount of paper fed per line is based on the value set using the line spacing\ncommand (<a href=\"esc_2.html\">ESC 2</a> or <a href=\"esc_3.html\">ESC 3</a>).\n</div>\n</li>\n<li>\n<div>After printing, the print postion is moved to left side of the printable area. Also,\nthe printer is in the status \"<a href=\"glossary.html\">Beginning of the line</a>\".\n</div>\n</li>\n<li>\n<div>When this command is processed in Page mode, only the print position moves, and the\nprinter does not perform actual printing.\n</div>\n</li>\n</ul>\n</div>\n"
+    }
+  ]
+}
