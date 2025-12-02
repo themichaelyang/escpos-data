@@ -1,5 +1,5 @@
 import "bun"
-import { openPage } from "./web"
+import { openPage, getBrowser } from "./web"
 import { sleep } from "bun"
 
 type CommandOverview = {
@@ -14,24 +14,21 @@ const commands: Array<CommandOverview> =
   await Bun.file("data/commands.json").json()
 
 let filesWritten = 0
-const browsers: any[] = []
+const browser = await getBrowser()
 
 process.on("SIGINT", async () => {
-  console.log("\nClosing browsers...")
-  for (const browser of browsers) {
-    await browser.close()
-  }
+  console.log("\nClosing browser...")
+  await browser.close()
   process.exit(0)
 })
 
-let results = commands.slice(10, 20).map(async (command) => {
+let results = commands.slice(20, 30).map(async (command) => {
   const url = command["Link"]
 
   console.log(`Handling [${command["Command"]}]: ${command["Description"]}`)
 
   await sleep(Math.random() * 5000)
-  const { browser, page } = await openPage(url)
-  browsers.push(browser)
+  const { page } = await openPage(url)
 
   let parsed = await page.evaluate(() => {
     let getTitle = (el: Element) =>
@@ -124,7 +121,7 @@ let results = commands.slice(10, 20).map(async (command) => {
   console.log(`Writing to ${fileName}`)
 
   let file = await Bun.write(fileName, JSON.stringify(command))
-  await browser.close()
+  await page.close()
 
   filesWritten += 1
   console.log(`${filesWritten} files written`)
@@ -134,4 +131,6 @@ let results = commands.slice(10, 20).map(async (command) => {
 
 await Promise.all(results)
 console.log(`Done! ${filesWritten} total files written`)
+
+await browser.close()
 process.exit(0)

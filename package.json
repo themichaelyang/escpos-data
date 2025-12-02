@@ -7,8 +7,8 @@
   },
   "scripts": {
     "generate-command-list": "bun src/commands.ts",
-    "generate-command-details": "bun src/details.ts",
-    "format-data": "bunx prettier --write 'data/**/*.json'"
+    "format-data": "bunx prettier --write 'data/**/*.json'",
+    "generate-command-details": "bun src/details.ts && bun run format-data"
   },
   "peerDependencies": {
     "typescript": "^5"

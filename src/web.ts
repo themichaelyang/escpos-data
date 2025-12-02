@@ -1,10 +1,19 @@
 import puppeteer from "puppeteer-core"
 
+let browserInstance: any = null
+
+export async function getBrowser() {
+  if (!browserInstance) {
+    browserInstance = await puppeteer.launch({
+      executablePath: process.env.CHROME_PATH,
+      headless: false,
+    })
+  }
+  return browserInstance
+}
+
 export async function openPage(url: string) {
-  const browser = await puppeteer.launch({
-    executablePath: process.env.CHROME_PATH,
-    headless: false,
-  })
+  const browser = await getBrowser()
 
   const page = await browser.newPage()
   console.log(`Visiting ${url}`)
