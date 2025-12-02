@@ -2,7 +2,7 @@ import puppeteer from "puppeteer-core"
 import { openPage } from "./web"
 import "bun"
 
-let page = await openPage(
+let { browser, page } = await openPage(
   "https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/commands.html",
 )
 

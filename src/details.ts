@@ -115,7 +115,12 @@ let results = commands.slice(10, 20).map(async (command) => {
 
   command["Details"] = parsed
 
-  let fileName = `data/command/${command["Category"]}/${command["Description"]}.json`
+  // Sanitize filename by replacing slashes
+  const sanitizeFilename = (name: string) => {
+    return name.replace(/\//g, " or ")
+  }
+
+  let fileName = `data/command/${sanitizeFilename(command["Category"])}/${sanitizeFilename(command["Description"])}.json`
   console.log(`Writing to ${fileName}`)
 
   let file = await Bun.write(fileName, JSON.stringify(command))
